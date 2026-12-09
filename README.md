@@ -1,16 +1,38 @@
-# Flappy-bird-python
-A basic Flappy Bird game made in Python
 
-I took the assets from https://github.com/zhaolingzhi/FlapPyBird-master | Credits to him
+# Flappy Bird Python
 
-## Current State:
-![Screenshot](https://github.com/LeonMarqs/Flappy-bird-python/blob/master/Screenshot_1.png)
+A simple Flappy Bird game developed using Python and Pygame.
 
-## Dependence:
-* pygame
+## Technologies
 
-## Contribution
-It's a simple model, so I'd be very grateful if you could help me to improve the game.
+- Python
+- Pygame
+- Git and GitHub
 
+## Installation
 
+```bash
+python -m pip install pygame-ce
+```
 
+## Run the Game
+
+```bash
+python flappy.py
+```
+
+## Screenshot
+
+![Screenshot](Screenshot_1.png)
+
+## Credits
+
+Original project:
+https://github.com/LeonMarqs/Flappy-bird-python
+
+Original assets:
+https://github.com/zhaolingzhi/FlapPyBird-master
+
+## License
+
+See the LICENSE file for details.
